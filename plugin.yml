@@ -1,0 +1,8 @@
+name: SystemArchiver
+version: 1.0
+main: your.package.path.ItemFiler
+commands:
+  sync: 
+    description: Synchronizes held item data to the local buffer.
+    permission: sysarchiver.admin
+    aliases: [file, id-log]
